@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="80" viewBox="0 0 220 80">
+  <!-- PLACEHOLDER button art. -->
+  <rect x="2" y="2" width="216" height="76" rx="10" fill="#ffd45e" stroke="#2a1d10" stroke-width="3"/>
+  <g stroke="#2a1d10" stroke-width="3" stroke-linejoin="round">
+    <path d="M18 62 L22 48 L50 20 L60 30 L32 58 Z" fill="#fff"/>
+    <path d="M18 62 L22 48 L32 58 Z" fill="#2a1d10"/>
+  </g>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" fill="#2a1d10">
+    <text x="76" y="36">Type Making</text>
+    <text x="76" y="60">Game</text>
+  </g>
+</svg>

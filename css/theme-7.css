@@ -1,0 +1,23 @@
+/* Everything here depends on 7.css. For a 98.css version, replace this file
+   (and vendor/7css/7.css); site.css should not need to change. */
+
+:root {
+  --ui-font: 9pt "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  --paper: #fff;
+  --ink: #111;
+  --muted: #666;
+  --line: #c8d0da;
+  --highlight: #d6ebfc;
+  --card: rgba(240, 244, 249, 0.92);
+}
+
+.window.glass { --w7-w-bg: #4580c4aa; }
+
+.window-body { background: #f0f0f0; }
+
+menu[role=tablist] { padding-left: 2px; }
+
+[role=listbox] [role=option] { cursor: pointer; }
+
+/* 7.css sets display on panels; keep [hidden] working. */
+[role=tabpanel][hidden] { display: none; }

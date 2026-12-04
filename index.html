@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tippity Type</title>
+  <meta name="description" content="Fonts from Tippity Type Foundry, free for non-commercial creative use.">
+  <!-- THEME: these two lines are the look. site.css and app.js are the core. -->
+  <link rel="stylesheet" href="vendor/7css/7.css">
+  <link rel="stylesheet" href="css/theme-7.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="window glass active masthead">
+    <div class="title-bar">
+      <div class="title-bar-text" id="title-font">Tippity Type</div>
+    </div>
+    <div class="window-body">
+      <!-- js/title.js draws this in a randomly chosen font on each visit. -->
+      <h1><canvas id="title-canvas" role="img" aria-label="Tippity Type">Tippity Type</canvas></h1>
+    </div>
+  </header>
+
+  <main class="desktop">
+    <section class="window glass active list-window" aria-labelledby="list-title">
+      <div class="title-bar">
+        <div class="title-bar-text" id="list-title">Fonts</div>
+      </div>
+      <div class="window-body">
+        <ul id="font-list" role="listbox" tabindex="0" aria-labelledby="list-title"></ul>
+      </div>
+    </section>
+
+    <section class="window glass active viewer-window" id="viewer" aria-labelledby="viewer-title">
+      <div class="title-bar">
+        <div class="title-bar-text" id="viewer-title">Tippity Type</div>
+        <div class="title-bar-controls">
+          <button type="button" id="btn-min" aria-label="Minimize"></button>
+          <button type="button" id="btn-max" aria-label="Maximize"></button>
+          <button type="button" id="btn-close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="window-body">
+        <section class="tabs">
+          <menu role="tablist" aria-label="Font views">
+            <button type="button" role="tab" id="tab-specimen" aria-controls="panel-specimen" aria-selected="true">Specimen</button>
+            <button type="button" role="tab" id="tab-glyphs" aria-controls="panel-glyphs">Glyphs</button>
+            <button type="button" role="tab" id="tab-about" aria-controls="panel-about">About</button>
+            <button type="button" role="tab" id="tab-download" aria-controls="panel-download">Download</button>
+          </menu>
+
+          <article role="tabpanel" id="panel-specimen" aria-labelledby="tab-specimen">
+            <div class="toolbar">
+              <label for="style-select">Style</label>
+              <select id="style-select"></select>
+              <label for="size-range">Size</label>
+              <input type="range" id="size-range" min="16" max="160" value="56">
+              <output id="size-out" for="size-range">56 px</output>
+            </div>
+            <input type="text" id="sample-input" aria-label="Type your own sample text" placeholder="Type your own text here" autocomplete="off">
+            <div class="stage" id="stage"></div>
+            <p class="note" id="note" aria-live="polite"></p>
+          </article>
+
+          <article role="tabpanel" id="panel-glyphs" aria-labelledby="tab-glyphs" hidden></article>
+          <article role="tabpanel" id="panel-about" aria-labelledby="tab-about" hidden></article>
+          <article role="tabpanel" id="panel-download" aria-labelledby="tab-download" hidden></article>
+        </section>
+      </div>
+      <div class="status-bar">
+        <p class="status-bar-field" id="status-styles"></p>
+        <p class="status-bar-field" id="status-glyphs"></p>
+        <p class="status-bar-field">CC BY-NC-SA 4.0</p>
+      </div>
+    </section>
+
+    <noscript><p class="footer-card">This font viewer needs JavaScript. All the fonts are also on <a href="https://github.com/AHeathNE/TippityType">GitHub</a>.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <p>Fonts by Tippity Type Foundry. Unfinished, and free for non-commercial creative purposes under
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+      <p><a href="https://github.com/AHeathNE/TippityType">Fonts on GitHub</a> &middot; <a href="LICENCE.txt">Licence text</a></p>
+      <p class="credit">Background: Hayden Valley, Yellowstone. Photo by NPS / Jacob W. Frank, public domain.</p>
+    </div>
+
+    <!-- Related sites. Swap each img for your illustrated button. -->
+    <nav class="badges" aria-label="Related sites">
+      <a href="https://aheathne.github.io/type-making-game/"><img src="img/btn-type-making-game.svg" alt="Type Making Game" width="220" height="80"></a>
+      <a href="https://aheathne.github.io/type-designer-pocket/"><img src="img/btn-type-designer-pocket.svg" alt="Type Designer Pocket" width="220" height="80"></a>
+    </nav>
+  </footer>
+
+  <script src="data/fonts.js"></script>
+  <script src="js/title.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
