@@ -19,5 +19,18 @@ menu[role=tablist] { padding-left: 2px; }
 
 [role=listbox] [role=option] { cursor: pointer; }
 
+/* Footer game links, drawn like 7.css buttons while staying real links. */
+.game-button {
+  background: var(--w7-el-grad);
+  border: 1px solid var(--w7-el-bd);
+  border-radius: var(--w7-el-bdr);
+  box-shadow: var(--w7-el-sd);
+}
+.game-button:hover, .game-button:focus-visible {
+  background: var(--w7-el-grad-h);
+  border-color: var(--w7-el-bd-h);
+}
+.game-button:active { background: var(--w7-el-grad-a); }
+
 /* 7.css sets display on panels; keep [hidden] working. */
 [role=tabpanel][hidden] { display: none; }

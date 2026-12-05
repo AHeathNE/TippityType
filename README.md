@@ -38,7 +38,7 @@ Needs Python 3 and Pillow.
 - Page title: `js/title.js` draws "Tippity Type" in a random font on each visit.
   Large colour fonts and Blook are left out. Preview one with
   `?title=Cooper-Jell` on the end of the address.
-- Game buttons: `img/btn-*.svg`, links are in the footer of `index.html`
+- Game buttons: text, emoji and links are in the footer of `index.html`
 - Background: Hayden Valley. To change it, put a `.jpg` in `art/backgrounds/`,
   run `build.py`, then point `css/site.css` at `img/bg-<name>.png` and update the
   photo credit in the footer of `index.html`

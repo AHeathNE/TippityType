@@ -169,9 +169,17 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
 }
 .footer-card p { margin: 4px 0; }
 .credit { color: var(--muted); }
-.badges { display: flex; flex-wrap: wrap; gap: 12px; }
-.badges a { display: block; line-height: 0; }
-.badges a:hover, .badges a:focus-visible { transform: translateY(-3px); }
+.game-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.game-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.game-button span { font-size: 22px; line-height: 1; }
 
 @media (max-width: 720px) {
   body { padding: 8px; }
