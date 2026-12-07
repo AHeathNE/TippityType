@@ -161,7 +161,7 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
   margin-top: auto;
 }
 .footer-card {
-  max-width: 520px;
+  max-width: 460px;
   padding: 8px 12px;
   background: var(--card);
   border: 1px solid var(--line);
@@ -174,7 +174,7 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 16px;
+  padding: 8px 12px;
   font-size: 14px;
   color: var(--ink);
   text-decoration: none;
