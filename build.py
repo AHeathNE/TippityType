@@ -216,15 +216,17 @@ def svg_preview(font, lines, out):
 
 # ---------------------------------------------------------------- downloads
 
-def write_zip(path, family, files):
+def write_zip(path, family, files, by=None):
+    maker = f"{by}, Tippity Type Foundry" if by else "Tippity Type Foundry"
     readme = (
         f"{family}\n"
+        + (f"Special credit: {family} is by {by}.\n" if by else "") +
         "Tippity Type Foundry\n\n"
         "Free to use for non-commercial creative purposes. These fonts are unfinished.\n"
         "Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International\n"
         "https://creativecommons.org/licenses/by-nc-sa/4.0/\n"
         "The full licence text is in LICENCE.txt.\n\n"
-        f"Credit: {family} by Tippity Type Foundry, CC BY-NC-SA 4.0, {REPO_URL}\n"
+        f"Credit: {family} by {maker}, CC BY-NC-SA 4.0, {REPO_URL}\n"
     )
     entries = [(f.name, f.read_bytes()) for f in files]
     entries += [("LICENCE.txt", (ROOT / "LICENCE.txt").read_bytes()), ("README.txt", readme.encode())]
@@ -312,11 +314,12 @@ def main():
             styles.append(style)
         styles.sort(key=style_key)
         archive = DOWNLOADS / f"{fid}.zip"
-        write_zip(archive, name, files)
+        write_zip(archive, name, files, info.get("by"))
         out.append({
             "id": fid,
             "name": name,
             "about": info.get("about", ""),
+            **({"by": info["by"]} if "by" in info else {}),
             "styles": styles,
             "zip": {"file": f"downloads/{archive.name}", "size": archive.stat().st_size},
         })

@@ -200,6 +200,11 @@
 
   // ------------------------------------------------------------ about, download
 
+  // A family with a named maker ("by" in content/families.json).
+  const specialCredit = () => family.by
+    ? [el("p", { className: "special-credit" }, `Special credit: ${family.name} is by ${family.by}.`)]
+    : [];
+
   function renderAbout() {
     const names = family.styles.map((s) => s.label).join(", ");
     const have = supported(style);
@@ -211,6 +216,7 @@
     const panel = $("panel-about");
     panel.replaceChildren(
       el("h2", null, family.name),
+      ...specialCredit(),
       el("p", null, family.about || "No description yet."),
       el("p", null, `Styles: ${names}`));
     if (gaps.length) {
@@ -227,6 +233,7 @@
 
     $("panel-download").replaceChildren(
       el("h2", null, "Download " + family.name),
+      ...specialCredit(),
       el("p", null,
         el("a", { className: "button-link", href: encodeURI(family.zip.file), download: family.id + ".zip" },
           `Download all styles (.zip, ${sizeText(family.zip.size)})`)),
@@ -234,7 +241,7 @@
       el("table", null, el("tbody", null, ...rows)),
       el("h2", null, "Licence"),
       el("p", null, "Free to use for non-commercial creative purposes. Shared under Creative Commons Attribution-NonCommercial-ShareAlike 4.0: give credit, no commercial use, and share any changed version under the same licence."),
-      el("p", null, `Credit line: ${family.name} by Tippity Type Foundry, CC BY-NC-SA 4.0`),
+      el("p", null, `Credit line: ${family.name} by ${family.by ? family.by + ", " : ""}Tippity Type Foundry, CC BY-NC-SA 4.0`),
       el("p", null,
         el("a", { href: "https://creativecommons.org/licenses/by-nc-sa/4.0/" }, "Licence summary"),
         " · ",

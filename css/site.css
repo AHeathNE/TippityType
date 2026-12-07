@@ -139,6 +139,13 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
 /* Specimen text takes the size slider, not the panel's text size. */
 [role=tabpanel] .specimen p:not([style]) { font-size: inherit; line-height: 1.25; }
 
+.special-credit {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  background: var(--highlight);
+  font-weight: bold;
+}
+
 .button-link {
   display: inline-block;
   padding: 6px 16px;

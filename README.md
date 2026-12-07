@@ -35,6 +35,8 @@ Needs Python 3 and Pillow.
 ## Edit
 
 - Font names and About text: `content/families.json`, then run `build.py`
+- Special credit: add `"by": "Name"` to a family there. It shows on the About
+  and Download tabs, in the credit line and in the zip's `README.txt`
 - Page title: `js/title.js` draws "Tippity Type" in a random font on each visit.
   Large colour fonts and Blook are left out. Preview one with
   `?title=Cooper-Jell` on the end of the address.
