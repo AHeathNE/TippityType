@@ -176,7 +176,8 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
 }
 .footer-card p { margin: 4px 0; }
 .credit { color: var(--muted); }
-.game-links { display: flex; flex-wrap: wrap; gap: 12px; }
+/* Two columns, so four buttons still sit beside the licence box. */
+.game-links { display: grid; grid-template-columns: repeat(2, max-content); justify-content: end; gap: 12px; }
 .game-button {
   display: inline-flex;
   align-items: center;
@@ -191,6 +192,7 @@ img { image-rendering: auto; max-width: 100%; height: auto; }
 @media (max-width: 720px) {
   body { padding: 8px; }
   #title-canvas { height: 80px; }
+  .game-links { grid-template-columns: max-content; justify-content: start; }
   .desktop { flex-direction: column; height: auto; }
   .list-window { width: 100%; height: 200px; }
   .viewer-window { flex: none; height: 560px; }
