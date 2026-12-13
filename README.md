@@ -2,7 +2,7 @@
 
 A static page showing the fonts from https://github.com/AHeathNE/TippityType.
 
-Live at https://aheathne.github.io/TippityType/
+Live at https://tippitytype.com/
 
 ## Publishing
 
